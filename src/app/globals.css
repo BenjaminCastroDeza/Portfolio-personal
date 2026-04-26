@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-surface: #fcf8fa;
+  --color-on-surface: #1b1b1d;
+  --color-on-surface-variant: #45464d;
+  --color-outline: #76777d;
+  --color-outline-variant: #c6c6cd;
+  --color-background: #fcf8fa;
+  --color-on-background: #1b1b1d;
+  --color-surface-container: #f0edef;
+  --color-surface-container-low: #f6f3f5;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #eae7e9;
+  --color-surface-container-highest: #e4e2e4;
+  --color-secondary-container: #d0e1fb;
+  --color-on-secondary-container: #54647a;
+  --color-primary-container: #131b2e;
+  --color-on-primary-container: #7c839b;
+  --color-primary-fixed-dim: #bec6e0;
+  
+  --spacing-container-max: 960px;
+  --spacing-element-gap: 24px;
+  --spacing-unit: 8px;
+  --spacing-section-padding: 128px;
+  --spacing-gutter: 32px;
+
+  --font-sans: var(--font-inter), sans-serif;
+  --font-mono: var(--font-space-grotesk), monospace;
+  --font-heading: var(--font-oswald), sans-serif;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Base heading styles to apply Oswald font */
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-heading);
+}
+
+/* Replicate custom typography styles from DESIGN.md */
+@utility font-h1 {
+  font-size: 48px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  font-family: var(--font-heading);
+}
+@utility font-h2 {
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+  font-family: var(--font-heading);
+}
+@utility font-h3 {
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 600;
+  font-family: var(--font-heading);
+}
+@utility font-body-lg {
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 400;
+  font-family: var(--font-sans);
+}
+@utility font-body-md {
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  font-family: var(--font-sans);
+}
+@utility font-mono-label {
+  font-size: 14px;
+  line-height: 1.0;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+  font-family: var(--font-mono);
+}
+@utility font-caption {
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 500;
+  font-family: var(--font-sans);
+}

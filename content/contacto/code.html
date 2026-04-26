@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#0b1c30",
+                    "on-error": "#ffffff",
+                    "secondary": "#505f76",
+                    "inverse-surface": "#303032",
+                    "surface-container-low": "#f6f3f5",
+                    "tertiary-fixed-dim": "#dec29a",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#000000",
+                    "on-tertiary-fixed-variant": "#574425",
+                    "surface-dim": "#dcd9db",
+                    "error": "#ba1a1a",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-tertiary-fixed": "#271901",
+                    "tertiary-container": "#271901",
+                    "on-secondary-container": "#54647a",
+                    "surface-container": "#f0edef",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed": "#131b2e",
+                    "inverse-primary": "#bec6e0",
+                    "secondary-fixed-dim": "#b7c8e1",
+                    "inverse-on-surface": "#f3f0f2",
+                    "tertiary-fixed": "#fcdeb5",
+                    "secondary-container": "#d0e1fb",
+                    "surface-bright": "#fcf8fa",
+                    "surface": "#fcf8fa",
+                    "surface-container-high": "#eae7e9",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#38485d",
+                    "on-tertiary-container": "#98805d",
+                    "background": "#fcf8fa",
+                    "primary-fixed": "#dae2fd",
+                    "surface-container-highest": "#e4e2e4",
+                    "on-primary-container": "#7c839b",
+                    "outline-variant": "#c6c6cd",
+                    "tertiary": "#000000",
+                    "secondary-fixed": "#d3e4fe",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "on-surface-variant": "#45464d",
+                    "error-container": "#ffdad6",
+                    "outline": "#76777d",
+                    "primary-container": "#131b2e",
+                    "on-primary": "#ffffff",
+                    "on-background": "#1b1b1d",
+                    "surface-tint": "#565e74",
+                    "on-surface": "#1b1b1d",
+                    "surface-variant": "#e4e2e4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "960px",
+                    "element-gap": "24px",
+                    "unit": "8px",
+                    "section-padding": "128px",
+                    "gutter": "32px"
+            },
+            "fontFamily": {
+                    "h2": ["Inter"],
+                    "caption": ["Inter"],
+                    "h1": ["Inter"],
+                    "mono-label": ["Space Grotesk"],
+                    "body-lg": ["Inter"],
+                    "h3": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "h2": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "caption": ["13px", {"lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "500"}],
+                    "h1": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "mono-label": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.3", "letterSpacing": "0", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fcf8fa;
+            color: #1b1b1d;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+<!-- TopNavBar -->
+<header class="w-full border-b border-slate-200 bg-white sticky top-0 z-50">
+<div class="max-w-[960px] mx-auto flex justify-between items-center h-16 px-8">
+<div class="font-mono font-bold text-lg tracking-tighter text-slate-900">CS_ARCHIVE</div>
+<nav class="hidden md:flex items-center gap-8 font-mono text-sm tracking-tight">
+<a class="text-slate-500 hover:text-slate-900 transition-colors" href="#">Home</a>
+<a class="text-slate-500 hover:text-slate-900 transition-colors" href="#">Projects</a>
+<a class="text-slate-500 hover:text-slate-900 transition-colors" href="#">Experience</a>
+<a class="border-b border-slate-900 text-slate-900" href="#">Contact</a>
+</nav>
+<a class="font-mono text-sm tracking-tight text-slate-900 hover:underline" href="#">CV_PDF</a>
+</div>
+</header>
+<main class="max-w-[960px] mx-auto px-8 pt-24 pb-32">
+<!-- Hero Section -->
+<section class="mb-32">
+<h1 class="font-h1 text-h1 text-on-background mb-8">Establish connection.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Initiate a professional inquiry or request technical collaboration. Responses are typically processed within 24 standard business hours.
+            </p>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-16">
+<!-- Contact Form -->
+<div class="md:col-span-7">
+<form action="#" class="space-y-8" method="POST">
+<div class="space-y-2">
+<label class="font-mono-label text-mono-label uppercase text-outline" for="name">01_IDENTIFIER</label>
+<input class="w-full bg-transparent border border-outline-variant px-4 py-3 focus:border-primary focus:ring-0 rounded-none font-mono text-sm placeholder:text-slate-300" id="name" name="name" placeholder="FULL NAME" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-mono-label text-mono-label uppercase text-outline" for="email">02_ENDPOINT</label>
+<input class="w-full bg-transparent border border-outline-variant px-4 py-3 focus:border-primary focus:ring-0 rounded-none font-mono text-sm placeholder:text-slate-300" id="email" name="email" placeholder="EMAIL ADDRESS" required="" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-mono-label text-mono-label uppercase text-outline" for="message">03_DATA_PAYLOAD</label>
+<textarea class="w-full bg-transparent border border-outline-variant px-4 py-3 focus:border-primary focus:ring-0 rounded-none font-mono text-sm placeholder:text-slate-300 resize-none" id="message" name="message" placeholder="WRITE YOUR MESSAGE HERE..." required="" rows="6"></textarea>
+</div>
+<button class="inline-flex items-center gap-4 bg-primary text-on-primary px-8 py-4 font-mono-label text-mono-label uppercase tracking-widest hover:opacity-90 transition-opacity" type="submit">
+                        TRANSMIT_DATA
+                        <span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</form>
+</div>
+<!-- Side Metadata & Links -->
+<div class="md:col-span-5 space-y-16">
+<!-- Directory -->
+<div>
+<h3 class="font-mono-label text-mono-label uppercase text-outline mb-6">PUBLIC_KEYS</h3>
+<ul class="space-y-4">
+<li>
+<a class="group flex items-center justify-between border-b border-outline-variant pb-4 hover:border-primary transition-colors" href="#">
+<span class="font-h3 text-h3">GitHub</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary">arrow_outward</span>
+</a>
+</li>
+<li>
+<a class="group flex items-center justify-between border-b border-outline-variant pb-4 hover:border-primary transition-colors" href="#">
+<span class="font-h3 text-h3">LinkedIn</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary">arrow_outward</span>
+</a>
+</li>
+<li>
+<a class="group flex items-center justify-between border-b border-outline-variant pb-4 hover:border-primary transition-colors" href="#">
+<span class="font-h3 text-h3">Twitter/X</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary">arrow_outward</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- Direct Access -->
+<div>
+<h3 class="font-mono-label text-mono-label uppercase text-outline mb-6">DIRECT_ACCESS</h3>
+<div class="p-8 bg-surface-container border border-outline-variant">
+<p class="font-mono text-sm mb-2 text-on-surface-variant">SECURE_EMAIL:</p>
+<a class="font-body-lg text-body-lg font-bold hover:underline" href="mailto:sys.admin@archive.dev">sys.admin@archive.dev</a>
+<div class="mt-8">
+<p class="font-mono text-[10px] text-outline leading-tight">
+                                ENCRYPTION: TLS 1.3<br/>
+                                STATUS: LISTENING<br/>
+                                LOCATION: GMT+1
+                            </p>
+</div>
+</div>
+</div>
+<!-- Abstract Decorative Card -->
+<div class="w-full aspect-square border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-80" data-alt="Minimalist abstract digital landscape with fine grey lines and geometric wireframe structures on a clean off-white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgghPQWdTtBE4F2Lz2uf2wdt_TikiF9ZTtCg8M7M3TaNlQd7Zg3vE5zI1ZDoDNkfT_Up4B-KPy6Hj4WEFY8ExyZCpoDDWg-3H9CodRu45o54N4V6mb7NCluyxB8PPPmJ3Z8d6mIIuMbVAXSmwBi8Vqd8aZLqTFZd4U1MbpIWaH57PEs9kiF18MYZw0kF26tYMafj-WAJjRTiiQrFA2_GGaxw4oqqIidTAxjFDxm5uoByIXs5QEDxDKS-tz_u2soTuIBPHk_SQgdUk"/>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-200 mt-32 bg-slate-50">
+<div class="max-w-[960px] mx-auto py-12 px-8 flex justify-between items-center">
+<div class="font-mono text-[10px] uppercase tracking-widest text-slate-500">
+                © 2024 TERMINAL_SYSTEMS. ALL RIGHTS RESERVED.
+            </div>
+<div class="flex gap-8">
+<a class="font-mono text-[10px] uppercase tracking-widest text-slate-500 hover:underline" href="#">GITHUB</a>
+<a class="font-mono text-[10px] uppercase tracking-widest text-slate-500 hover:underline" href="#">LINKEDIN</a>
+<a class="font-mono text-[10px] uppercase tracking-widest text-slate-500 hover:underline" href="#">SOURCE</a>
+</div>
+</div>
+</footer>
+</body></html>
